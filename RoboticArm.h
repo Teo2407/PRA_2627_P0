@@ -1,7 +1,7 @@
-#include <stdio.h>
-#define 'Roboticarm_h'
+#ifndef ROBOTICARM_H
+#define ROBOTICARM_H
 
-class Roboticarm {
+class RoboticArm {
 	private:
 		double x;
 		double y;
@@ -9,7 +9,7 @@ class Roboticarm {
 		bool holding;
 
 	public:
-		Roboticarm(double x=0.0,double y= 0.0, double z=0.0);
+		RoboticArm(double x=0.0,double y= 0.0, double z=0.0);
 		void grab();
 		void release();
 		void move(double newX,double newY,double newZ);

@@ -1,10 +1,10 @@
 #include <iostream>
-#include "Roboticarm.h"
+#include "RoboticArm.h"
 
 int main (){
-	Roboticarm arm;
+	RoboticArm arm;
 
-	std::cout << "Posicion  inicial: (" << arm.getX()<< ", "<<arm getY() <<", "<<arm.getZ <<")\n";
+	std::cout << "Posicion  inicial: (" << arm.getX()<< ", "<<arm. getY() <<", "<<arm.getZ() <<")\n";
 	
 	arm.move(10.0,5.5,3.2);
 	std::cout << "Movido: (" <<arm.getX() << ", " << arm.getY() << ", " << ", "<< arm.getZ() <<")\n";
